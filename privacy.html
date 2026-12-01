@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wi-Fi Speed Test — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1c1c1e; background: #ffffff; }
+  @media (prefers-color-scheme: dark) { body { color: #f2f2f7; background: #000000; } }
+  main { max-width: 46em; margin: 0 auto; padding: 3rem 1.5rem; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin-bottom: .5rem; }
+  h2 { font-size: 1.3rem; margin-top: 2rem; }
+  h3 { font-size: 1.1rem; margin-top: 1.5rem; }
+  a { color: #0a66c2; }
+  @media (prefers-color-scheme: dark) { a { color: #4495f2; } }
+  ul { padding-left: 1.4rem; }
+  li { margin: .4rem 0; }
+  .meta { color: #6e6e73; font-size: .95rem; }
+  @media (prefers-color-scheme: dark) { .meta { color: #98989d; } }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e5e5ea; font-size: .9rem; color: #6e6e73; }
+  @media (prefers-color-scheme: dark) { footer { border-color: #38383a; color: #98989d; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Wi-Fi Speed Test Privacy Policy</h1>
+  <p class="meta">Effective date: 2026-12-01</p>
+
+  <p>This privacy policy applies to the Wi-Fi Speed Test &amp; Network Monitor app (hereby referred to as "Application") for Meta Quest devices that was created by Savva (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".</p>
+
+  <h2>Information Collection and Use</h2>
+  <p>The Application has <strong>no accounts, no ads, and no analytics</strong>. It does not collect, sell, or share any personal information, and the Service Provider operates <strong>no servers of its own</strong>. All of your data is stored <strong>locally on your device only</strong> and never transmitted to the Service Provider or any third party. In particular, the Application stores locally:</p>
+  <ul>
+    <li>Your speed-test history — measured download/upload speeds, ping and jitter, test date and time, and the server each test was run against (up to the 200 most recent results)</li>
+    <li>Your settings — theme, speed units (Mbps/Gbps), preferred test duration, and the preferred test server</li>
+    <li>Network details the Application displays — the SSID, band, channel, security and signal strength of your current Wi-Fi connection, nearby Wi-Fi networks found in scans, and the devices found in LAN scans (names, IP addresses, and the manufacturer shown from the MAC address via a built-in offline OUI database)</li>
+  </ul>
+  <p>The Application does not gather precise information about the location of your device, does not access your contacts, camera, or microphone, and does not use advertising identifiers.</p>
+
+  <h3>Location permission</h3>
+  <p>On Android 8+, the operating system requires a location permission before it will return Wi-Fi scan results to any app. The Application requests <strong>ACCESS_FINE_LOCATION solely to enable reading Wi-Fi scan results</strong> (your current connection and nearby networks). It does not use the permission to determine, store, or report your physical location, and it has no location services of its own.</p>
+
+  <h3>Speed tests</h3>
+  <p>When you run a speed test, the Application sends traffic to a <strong>public speed-test server you select</strong> (or from a small list of built-in servers): it downloads test files, optionally uploads a file back, and sends short TCP ping probes. No personal information is sent with these requests. The terms and privacy practices of the server you test against apply to that service, and you can pick any server from the list. A speed test is a network measurement, not a content service.</p>
+
+  <h3>LAN scans</h3>
+  <p>A LAN scan probes the local subnet of your network (short IP/ICMP reachability checks) to list connected devices. Probes are sent only to your own local network — never to the internet. The manufacturer of a device is resolved on-device from its MAC address using a built-in offline database of OUI prefixes; no query is sent to any service.</p>
+
+  <h3>Wi-Fi scans</h3>
+  <p>Nearby-network scans are performed locally by the Android Wi-Fi subsystem. SSIDs, signal strengths, frequencies and channels returned by a scan are kept on your device and shown only to you.</p>
+
+  <h3>Sharing a report</h3>
+  <p>When you use the "share report" feature, the Application writes a small plain-text summary of one test result to a private area of its own storage and hands it to the app you choose through the standard Android share sheet. The file is temporary, visible only to you and the app you pick, and is never uploaded anywhere by the Application.</p>
+
+  <h3>Optional Meta telemetry</h3>
+  <p>The Application uses the Meta Spatial SDK. Meta may offer <strong>optional, opt-in</strong> diagnostics/telemetry for Meta SDKs; this is governed by Meta's own privacy policy and terms (see <a href="https://www.meta.com/legal/privacy-policy/">Meta Privacy Policy</a>). Telemetry is disabled unless you opt in through the system or SDK prompts, and opting in is not required to use the Application. The Service Provider does not receive, access, or review any telemetry data.</p>
+
+  <h3>Third-party libraries</h3>
+  <p>The Application is built on Kotlin, Jetpack Compose, and standard Android/JVM networking APIs (HttpURLConnection, sockets). It does not bundle analytics, advertising, or crash-reporting SDKs. The only network services it ever contacts are the speed-test servers you select and the LAN/Wi-Fi interfaces of your own local network.</p>
+
+  <h3>Permissions</h3>
+  <p>The Application requests the following permissions: <strong>INTERNET</strong> and <strong>ACCESS_NETWORK_STATE</strong> (to run speed tests and show your connection state), <strong>ACCESS_WIFI_STATE</strong> and <strong>CHANGE_WIFI_MULTICAST_STATE</strong> (to read Wi-Fi and run local scans), and <strong>ACCESS_FINE_LOCATION</strong> (required by the Android system for Wi-Fi scan results — see above). It requests no other runtime permissions and does not read your media, contacts, or other personal data.</p>
+
+  <h2>Third Party Access</h2>
+  <p>The Service Provider does <strong>not</strong> share, sell, or transmit any of your information to third parties. The only outbound requests the Application makes are to the speed-test servers you select and the local-network probes described above, plus the optional Meta SDK telemetry (handled entirely by Meta, and only if you opt in).</p>
+  <p>The Service Provider may disclose information:</p>
+  <ul>
+    <li>as required by law, such as to comply with a subpoena, or similar legal process;</li>
+    <li>when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request.</li>
+  </ul>
+
+  <h2>Opt-Out Rights</h2>
+  <p>You can stop all storage of information by the Application easily by uninstalling it. You may use the standard uninstall processes as may be available as part of your device or via the application marketplace or network. Uninstalling the Application permanently removes your test history and settings from the device. You can avoid all internet use by simply not running a speed test — Wi-Fi and LAN screens work entirely on your local network. If you opted in to Meta SDK telemetry, you can disable it in the Meta system settings; the Service Provider does not control or receive that data.</p>
+
+  <h2>Data Retention Policy</h2>
+  <p>All Application data is stored <strong>only on your device</strong> and is retained only as long as the Application is installed (your speed-test history is limited to the 200 most recent results). The Service Provider has no server-side copies of your data and cannot access your data. If you delete the Application, your local data is deleted with it.</p>
+
+  <h2>Children</h2>
+  <p>The Service Provider does not use the Application to knowingly solicit data from or market to children under the age of 13.</p>
+  <p>The Application does not address anyone under the age of 13. The Service Provider does not knowingly collect personally identifiable information from children under 13 years of age. Because the Application does not collect any personal information, the Service Provider has no such data to delete; if you believe a child has used the Application, please contact the Service Provider at <a href="mailto:oisurka@gmail.com">oisurka@gmail.com</a> so that they can take any necessary actions.</p>
+
+  <h2>Security</h2>
+  <p>The Service Provider is concerned about safeguarding the confidentiality of your information. Because the Application stores your data only on your device and transmits nothing off-device except the speed-test traffic to the servers you select, there is no Service Provider-side storage to secure. The Service Provider provides physical, electronic, and procedural safeguards for any information they process or maintain.</p>
+
+  <h2>Changes</h2>
+  <p>This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.</p>
+  <p>This privacy policy is effective as of 2026-12-01.</p>
+
+  <h2>Your Consent</h2>
+  <p>By using the Application, you are consenting to the processing of your information as set forth in this Privacy Policy now and as amended by us.</p>
+
+  <h2>Contact Us</h2>
+  <p>If you have any questions regarding privacy while using the Application, or have questions about the practices, please contact the Service Provider via email at <a href="mailto:oisurka@gmail.com">oisurka@gmail.com</a>.</p>
+
+  <p class="meta"><em>This document is provided as a template for developer use and does not constitute legal advice.</em></p>
+
+  <footer>
+    <p><a href="index.html">← Wi-Fi Speed Test legal documents</a> · <a href="terms.html">Terms of Service</a></p>
+  </footer>
+</main>
+</body>
+</html>
